@@ -1,0 +1,8 @@
+package kh.edu.istad.restapi.dto;
+
+public record UserUpdateDto(
+        java.util.UUID id, String username,
+        String password,
+        String fullname
+) {
+}
